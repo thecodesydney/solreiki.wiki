@@ -1,0 +1,1 @@
+Adam approached us to assist him in building a website for his Reiki practice. He is looking at having a site with no more than 5 pages with payment gateway included.
