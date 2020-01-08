@@ -1,1 +1,1 @@
-1. [Overview](Welcome to the reiki wiki!)
+1. [Overview](https://github.com/thecodesydney/reiki/wiki/Overview)
