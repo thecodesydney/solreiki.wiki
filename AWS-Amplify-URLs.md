@@ -1,5 +1,5 @@
-**Master **- [https://master.d1yw8l63hebzqa.amplifyapp.com/](https://master.d1yw8l63hebzqa.amplifyapp.com/)
+**Master** - [https://master.dhvryztwpdlg9.amplifyapp.com/homepage.html](https://master.dhvryztwpdlg9.amplifyapp.com/homepage.html)
 <br/>
-**Staging-Branch** - [https://staging-branch.d1yw8l63hebzqa.amplifyapp.com/](https://staging-branch.d1yw8l63hebzqa.amplifyapp.com/)
+**Staging-Branch** - [https://staging-branch.dhvryztwpdlg9.amplifyapp.com/homepage.html](https://staging-branch.dhvryztwpdlg9.amplifyapp.com/homepage.html)
 
 
